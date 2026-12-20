@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "kezro",
+  "version": "${version}",
+  "name": "KEZRO CLIENT",
+  "description": "Autorski klient Minecraft Java Edition 1.21.11 oparty na Fabric.",
+  "authors": [
+    "KEZRO"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.kezro.client.KezroClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
